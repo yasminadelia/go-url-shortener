@@ -1,0 +1,28 @@
+# Binary files (Hasil build Go)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+__debug_bin
+
+# Dependency folders
+vendor/
+
+# Configuration & Secrets (Sangat Penting!)
+.env
+*.local
+
+# Docker data (Jika volume ditaruh di folder lokal)
+postgres_data/
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS specific files
+.DS_Store
+Thumbs.db
